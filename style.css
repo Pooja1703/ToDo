@@ -1,0 +1,110 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+    padding: 40px;
+}
+
+.container {
+    max-width: 1100px;
+    min-height: 650px;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input, select {
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid black;
+    flex: 1;
+    min-width: 0;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: rgb(4, 4, 4);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.input-section button {
+    min-width: 135px;
+}
+
+h2 {
+    font-size: 18px;
+    margin: 25px 0 18px;
+}
+
+.task {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.2fr auto;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 12px;
+    margin: 15px 5px;
+    background-color: black;
+    color: white;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.task.completed {
+    background-color: white;
+    color: rgb(234, 206, 206);
+    border: 1px solid black;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+}
+
+.actions button {
+    background: transparent;
+    color: inherit;
+    padding: 2px;
+    font-size: 17px;
+}
+
+@media (max-width: 650px) {
+    body {
+        padding: 15px;
+    }
+
+    .input-section {
+        flex-direction: column;
+    }
+
+    .input-section input,
+    .input-section select,
+    .input-section button {
+        width: 100%;
+        min-height: 40px;
+    }
+
+    .task {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+}
